@@ -1,0 +1,20 @@
+# Çevre değişkenleri (Şifreler buradadır, ASLA yükleme)
+.env
+
+# Python derleme dosyaları
+__pycache__/
+*.pyc
+
+# Sanal ortam (varsa)
+venv/
+env/
+
+# IDE ayarları
+.idea/
+.vscode/
+
+# Veritabanı verileri (Docker volume)
+pgdata/
+
+# Oluşturulan geçici grafikler
+charts/

@@ -1,0 +1,16 @@
+python-telegram-bot[job-queue]
+yfinance
+pandas
+numpy
+pandas_ta
+google-generativeai
+GoogleNews
+psycopg2-binary
+pytz
+streamlit
+sqlalchemy
+matplotlib>=3.7.1
+mplfinance>=0.12.9b7
+plotly
+feedparser
+requests
